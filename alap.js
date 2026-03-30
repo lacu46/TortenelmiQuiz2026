@@ -1,6 +1,8 @@
 let elozo=-1
 let sz=""
 let sorszam=0
+let valaszJo=0
+let valaszOsszes=0
 for (let i = 0; i < 3; i++) {
     for (let j = 0; j < 4; j++) {
         sz+=`
@@ -55,15 +57,25 @@ function nagyit(szam){
     let gombok=""
     for (let i = 0; i < 4; i++) {
         gombok+=`
-        <button onclick="ertekel('${szavakTomb[i]}')">${szavakTomb[i]}</button>
+        <button onclick="ertekel('${szavakTomb[i]}',${szam})">${szavakTomb[i]}</button>
         `
         
     }
     document.getElementById("gombokHelye").innerHTML=gombok
 }
 
-function ertekel(szemely){
-    alert(szemely)
+function ertekel(szemely,szam){
+    //alert(szemely)
+    //alert(szam)
+    valaszOsszes+=1
+    if(szemely==nevekTomb[szam].megoldas){
+        alert(`gyó ${pozitivTomb[Math.floor(Math.random()*pozitivTomb.length)]}`)
+        valaszJo+=1
+        }
+    else{
+        alert(`nem jao ${negativTomb[Math.floor(Math.random()*negativTomb.length)]}`)
+    }
+    document.getElementById("valasz").innerHTML=`Eredmény: ${valaszJo} jó válasz ${valaszOsszes} kérdésből! Százalékos eredmény: ${Math.round(valaszJo/valaszOsszes*100)}%`
 }
 function szegelyRajzol(szam){
     //alert(szam+1)

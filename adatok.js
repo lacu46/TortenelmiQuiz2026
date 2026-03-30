@@ -24,7 +24,7 @@ const nevekTomb = [
         "tipp3": "Petőfi Sándor"
     },
     {
-        "megoldas": "Churchill",
+        "megoldas": "Boss",
         "tipp1": "Franklin D. Roosevelt",
         "tipp2": "Joseph Stalin",
         "tipp3": "Dwight D. Eisenhower"
@@ -48,7 +48,7 @@ const nevekTomb = [
         "tipp3": "Stefánia hercegné"
     },
     {
-        "megoldas": "Dalai láma",
+        "megoldas": "Borsi Lajsi",
         "tipp1": "Mahatma Gandhi",
         "tipp2": "Nelson Mandela",
         "tipp3": "XIV. Benedek pápa"
